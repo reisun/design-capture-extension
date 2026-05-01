@@ -3,6 +3,12 @@
   "name": "Design Capture",
   "version": "0.1.0",
   "description": "Extract design information from web pages and generate DESIGN.md for AI coding agents.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "design-capture@example.com",
+      "strict_min_version": "109.0"
+    }
+  },
   "permissions": [
     "activeTab",
     "scripting"

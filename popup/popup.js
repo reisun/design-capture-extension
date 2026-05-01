@@ -1,5 +1,7 @@
 "use strict";
 
+const api = typeof browser !== "undefined" ? browser : chrome;
+
 const btnGenerate = document.getElementById("btn-generate");
 const btnCopy = document.getElementById("btn-copy");
 const btnDownload = document.getElementById("btn-download");
@@ -22,10 +24,10 @@ btnGenerate.addEventListener("click", async () => {
   previewContainer.style.display = "none";
 
   try {
-    const [tab] = await chrome.tabs.query({ active: true, currentWindow: true });
+    const [tab] = await api.tabs.query({ active: true, currentWindow: true });
     if (!tab?.id) throw new Error("No active tab found.");
 
-    const results = await chrome.scripting.executeScript({
+    const results = await api.scripting.executeScript({
       target: { tabId: tab.id },
       files: ["content/extractor.js"],
     });
