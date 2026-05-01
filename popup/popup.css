@@ -1,7 +1,110 @@
-/* Placeholder styles -- will be completed by UI task-lead */
-body {
-  width: 400px;
-  font-family: system-ui, sans-serif;
+* {
+  box-sizing: border-box;
   margin: 0;
+  padding: 0;
+}
+
+body {
+  width: 480px;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 14px;
+  color: #1a1a2e;
+  background: #f8f9fa;
+  padding: 16px;
+}
+
+#app {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+h1 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #16213e;
+}
+
+p {
+  font-size: 13px;
+  color: #555;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 10px 16px;
+  transition: background 0.15s;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+#btn-generate {
+  background: #0f3460;
+  color: #fff;
+  width: 100%;
+}
+
+#btn-generate:hover:not(:disabled) {
+  background: #16213e;
+}
+
+#preview-container {
+  border: 1px solid #dee2e6;
+  border-radius: 6px;
+  background: #fff;
+  overflow: hidden;
+}
+
+#preview {
+  max-height: 320px;
+  overflow-y: auto;
   padding: 12px;
+  font-size: 11px;
+  font-family: "Cascadia Code", "Fira Code", monospace;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  word-break: break-word;
+  color: #333;
+}
+
+#actions {
+  display: flex;
+  gap: 8px;
+  padding: 8px 12px;
+  border-top: 1px solid #dee2e6;
+  background: #f8f9fa;
+}
+
+#btn-copy,
+#btn-download {
+  flex: 1;
+  background: #e9ecef;
+  color: #16213e;
+  padding: 8px 12px;
+  font-size: 13px;
+}
+
+#btn-copy:hover,
+#btn-download:hover {
+  background: #dee2e6;
+}
+
+#status {
+  font-size: 12px;
+  min-height: 18px;
+}
+
+#status.success {
+  color: #2d6a4f;
+}
+
+#status.error {
+  color: #c1121f;
 }
