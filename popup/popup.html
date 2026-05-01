@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Design Capture</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div id="app">
+    <h1>Design Capture</h1>
+    <p>Extract design information from the current page.</p>
+    <button id="btn-generate">Generate DESIGN.md</button>
+    <div id="preview-container" style="display:none;">
+      <pre id="preview"></pre>
+      <div id="actions">
+        <button id="btn-copy">Copy to Clipboard</button>
+        <button id="btn-download">Download File</button>
+      </div>
+    </div>
+    <div id="status"></div>
+  </div>
+  <script src="../lib/markdown-generator.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
